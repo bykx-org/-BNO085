@@ -1,0 +1,19 @@
+# Keil 本机构建产物和用户配置
+/MDK-ARM/MKF/
+/MDK-ARM/*.lst
+/MDK-ARM/*.uvoptx
+/MDK-ARM/*.uvguix.*
+/MDK-ARM/DebugConfig/
+
+# 本地串口采样
+/vofa.txt
+
+# 示例未使用的 CMSIS 扩展、预编译库和文档
+/Drivers/CMSIS/Core/
+/Drivers/CMSIS/Core_A/
+/Drivers/CMSIS/DSP/
+/Drivers/CMSIS/Lib/
+/Drivers/CMSIS/NN/
+/Drivers/CMSIS/RTOS/
+/Drivers/CMSIS/RTOS2/
+/Drivers/CMSIS/docs/
